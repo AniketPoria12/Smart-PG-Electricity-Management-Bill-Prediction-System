@@ -89,7 +89,7 @@ Open your browser at: **`http://localhost:3000`**
 
 The GitHub Actions workflow builds and deploys the site whenever changes are pushed to `main`. In the repository, open **Settings → Pages** and set the source to **GitHub Actions**. After the first successful workflow run, the site is available at:
 
-**https://shuvankar1908.github.io/smart-pg/**
+**https://AniketPoria12.github.io/smart-pg/**
 
 The application uses browser-local demo data; each visitor has separate data in their browser.
 
